@@ -1,0 +1,59 @@
+[EXP-009] table: 10662 images (10479 + 183), 23 classes
+[EXP-009] modele convnext_tiny.fb_in22k_ft_in1k | timm mean/std (0.485, 0.456, 0.406) (0.229, 0.224, 0.225) | img 224
+[EXP-009] pli 0: train 7439 (dont 146 rares) | val 1710 (dont 37 rares) | test 1513
+[EXP-009] poids de classe: min 0.37 | mediane 1.19 | max 11.93 | plafonnes 4/23
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/kaggle/working/train23.py:211: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+[EXP-009] pli 0 ep 1/15 | loss 3.7248 | val macro-F1 (23 cl.) 0.4527 | 61s | mem max 4.5 Go
+[EXP-009] pli 0 ep 2/15 | loss 3.0094 | val macro-F1 (23 cl.) 0.5697 | 39s | mem max 4.5 Go
+[EXP-009] pli 0 ep 3/15 | loss 2.7700 | val macro-F1 (23 cl.) 0.5720 | 42s | mem max 4.5 Go
+[EXP-009] pli 0 ep 4/15 | loss 2.7800 | val macro-F1 (23 cl.) 0.5950 | 40s | mem max 4.5 Go
+[EXP-009] pli 0 ep 5/15 | loss 2.5806 | val macro-F1 (23 cl.) 0.5874 | 41s | mem max 4.5 Go
+[EXP-009] pli 0 ep 6/15 | loss 2.4877 | val macro-F1 (23 cl.) 0.6189 | 41s | mem max 4.5 Go
+[EXP-009] pli 0 ep 7/15 | loss 2.3543 | val macro-F1 (23 cl.) 0.6179 | 41s | mem max 4.5 Go
+[EXP-009] pli 0 ep 8/15 | loss 2.4029 | val macro-F1 (23 cl.) 0.6225 | 41s | mem max 4.5 Go
+[EXP-009] pli 0 ep 9/15 | loss 2.3570 | val macro-F1 (23 cl.) 0.6156 | 41s | mem max 4.5 Go
+[EXP-009] pli 0 ep 10/15 | loss 2.3289 | val macro-F1 (23 cl.) 0.6375 | 41s | mem max 4.5 Go
+[EXP-009] pli 0 ep 11/15 | loss 2.2509 | val macro-F1 (23 cl.) 0.6183 | 41s | mem max 4.5 Go
+[EXP-009] pli 0 ep 12/15 | loss 2.3478 | val macro-F1 (23 cl.) 0.6301 | 41s | mem max 4.5 Go
+[EXP-009] pli 0 ep 13/15 | loss 2.3078 | val macro-F1 (23 cl.) 0.6298 | 41s | mem max 4.5 Go
+[EXP-009] pli 0 ep 14/15 | loss 2.3317 | val macro-F1 (23 cl.) 0.6284 | 41s | mem max 4.5 Go
+[EXP-009] pli 0 ep 15/15 | loss 2.2607 | val macro-F1 (23 cl.) 0.6299 | 41s | mem max 4.5 Go
+[EXP-009] pli 1: train 7393 (dont 146 rares) | val 1756 (dont 37 rares) | test 1513
+[EXP-009] poids de classe: min 0.35 | mediane 1.21 | max 12.13 | plafonnes 4/23
+[EXP-009] pli 1 ep 1/15 | loss 3.7027 | val macro-F1 (23 cl.) 0.5147 | 44s | mem max 4.5 Go
+[EXP-009] pli 1 ep 2/15 | loss 3.1058 | val macro-F1 (23 cl.) 0.5654 | 40s | mem max 4.5 Go
+[EXP-009] pli 1 ep 3/15 | loss 2.8669 | val macro-F1 (23 cl.) 0.5982 | 40s | mem max 4.5 Go
+[EXP-009] pli 1 ep 4/15 | loss 2.7525 | val macro-F1 (23 cl.) 0.5899 | 40s | mem max 4.5 Go
+[EXP-009] pli 1 ep 5/15 | loss 2.6362 | val macro-F1 (23 cl.) 0.6137 | 40s | mem max 4.5 Go
+[EXP-009] pli 1 ep 6/15 | loss 2.5580 | val macro-F1 (23 cl.) 0.6291 | 40s | mem max 4.5 Go
+[EXP-009] pli 1 ep 7/15 | loss 2.5169 | val macro-F1 (23 cl.) 0.6257 | 40s | mem max 4.5 Go
+[EXP-009] pli 1 ep 8/15 | loss 2.3718 | val macro-F1 (23 cl.) 0.6304 | 40s | mem max 4.5 Go
+[EXP-009] pli 1 ep 9/15 | loss 2.4382 | val macro-F1 (23 cl.) 0.6284 | 40s | mem max 4.5 Go
+[EXP-009] pli 1 ep 10/15 | loss 2.4060 | val macro-F1 (23 cl.) 0.6266 | 40s | mem max 4.5 Go
+[EXP-009] pli 1 ep 11/15 | loss 2.3901 | val macro-F1 (23 cl.) 0.6115 | 40s | mem max 4.5 Go
+[EXP-009] pli 1 ep 12/15 | loss 2.3448 | val macro-F1 (23 cl.) 0.6269 | 40s | mem max 4.5 Go
+[EXP-009] pli 1 ep 13/15 | loss 2.3217 | val macro-F1 (23 cl.) 0.6393 | 40s | mem max 4.5 Go
+[EXP-009] pli 1 ep 14/15 | loss 2.3181 | val macro-F1 (23 cl.) 0.6406 | 40s | mem max 4.5 Go
+[EXP-009] pli 1 ep 15/15 | loss 2.3582 | val macro-F1 (23 cl.) 0.6412 | 40s | mem max 4.5 Go
+[EXP-009] pli 2: train 7390 (dont 147 rares) | val 1759 (dont 36 rares) | test 1513
+[EXP-009] poids de classe: min 0.36 | mediane 1.21 | max 12.08 | plafonnes 4/23
+/kaggle/working/train23.py:211: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+[EXP-009] pli 2 ep 1/15 | loss 3.7417 | val macro-F1 (23 cl.) 0.5638 | 44s | mem max 4.5 Go
+[EXP-009] pli 2 ep 2/15 | loss 3.0563 | val macro-F1 (23 cl.) 0.5457 | 40s | mem max 4.5 Go
+[EXP-009] pli 2 ep 3/15 | loss 2.9179 | val macro-F1 (23 cl.) 0.5688 | 40s | mem max 4.5 Go
+[EXP-009] pli 2 ep 4/15 | loss 2.7066 | val macro-F1 (23 cl.) 0.6099 | 40s | mem max 4.5 Go
+[EXP-009] pli 2 ep 5/15 | loss 2.6145 | val macro-F1 (23 cl.) 0.6003 | 40s | mem max 4.5 Go
+[EXP-009] pli 2 ep 6/15 | loss 2.5425 | val macro-F1 (23 cl.) 0.6255 | 40s | mem max 4.5 Go
+[EXP-009] pli 2 ep 7/15 | loss 2.5355 | val macro-F1 (23 cl.) 0.6304 | 40s | mem max 4.5 Go
+[EXP-009] pli 2 ep 8/15 | loss 2.4058 | val macro-F1 (23 cl.) 0.6810 | 40s | mem max 4.5 Go
+[EXP-009] pli 2 ep 9/15 | loss 2.3599 | val macro-F1 (23 cl.) 0.6530 | 40s | mem max 4.5 Go
+[EXP-009] pli 2 ep 10/15 | loss 2.3688 | val macro-F1 (23 cl.) 0.6752 | 40s | mem max 4.5 Go
+[EXP-009] pli 2 ep 11/15 | loss 2.3752 | val macro-F1 (23 cl.) 0.6581 | 40s | mem max 4.5 Go
+[EXP-009] pli 2 ep 12/15 | loss 2.3620 | val macro-F1 (23 cl.) 0.6372 | 40s | mem max 4.5 Go
+[EXP-009] pli 2 ep 13/15 | loss 2.2887 | val macro-F1 (23 cl.) 0.6551 | 40s | mem max 4.5 Go
+[EXP-009] pli 2 ep 14/15 | loss 2.2593 | val macro-F1 (23 cl.) 0.6535 | 40s | mem max 4.5 Go
+[EXP-009] pli 2 ep 15/15 | loss 2.2993 | val macro-F1 (23 cl.) 0.6514 | 40s | mem max 4.5 Go
+[EXP-009] fini

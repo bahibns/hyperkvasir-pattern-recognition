@@ -1,0 +1,28 @@
+[
+ {
+  "exp": "EXP-007",
+  "gpu": "0",
+  "model": "convnext_tiny.dinov3_lvd1689m",
+  "extra": [
+   "--ls",
+   "0.1",
+   "--mix",
+   "0.5"
+  ],
+  "status": "OK",
+  "note": "EXP-006 avec d'autres poids pre-entraines (un seul facteur change)"
+ },
+ {
+  "exp": "EXP-008",
+  "gpu": "1",
+  "model": "convnext_tiny.in12k_ft_in1k",
+  "extra": [
+   "--ls",
+   "0.1",
+   "--mix",
+   "0.5"
+  ],
+  "status": "OK",
+  "note": "EXP-006 avec d'autres poids pre-entraines (un seul facteur change)"
+ }
+]

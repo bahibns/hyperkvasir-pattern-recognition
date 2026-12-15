@@ -1,0 +1,42 @@
+9.2s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.2s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.2s 3 0.00s - to python to disable frozen modules.
+9.2s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.8s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.8s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.8s 7 0.00s - to python to disable frozen modules.
+9.8s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+16.7s 9 images en clusters mixtes : 220 | dont test : 15
+18.3s 10 oof_EXP-001.npy -> ['/kaggle/input/datasets/bahin9ch/hk16-oof']
+20.5s 11 oof_EXP-006.npy -> ['/kaggle/input/datasets/bahin9ch/hk16-oof']
+23.3s 12 oof_ENS9.npy -> ['/kaggle/input/datasets/bahin9ch/hk16-oof']
+24.6s 13 modele  jeu     F1  F1_sans_mixtes    ECE  ECE_T    NLL  NLL_T  Brier    T
+24.6s 14 EXP-001   CV 0.8709          0.8850 0.0423 0.0179 0.2642 0.2398 0.1167 1.30
+24.6s 15 EXP-001 test 0.8523          0.8521 0.0332 0.0189 0.2315 0.2221 0.1149 1.30
+24.6s 16 EXP-006   CV 0.8806          0.8898 0.1600 0.0114 0.4194 0.3062 0.1436 0.65
+24.6s 17 EXP-006 test 0.8555          0.8505 0.1624 0.0242 0.4191 0.2930 0.1487 0.65
+24.6s 18 ENS9   CV 0.8870          0.8973 0.0670 0.0154 0.2746 0.2373 0.1027 0.75
+24.6s 19 ENS9 test 0.8589          0.8587 0.0733 0.0207 0.2830 0.2437 0.1112 0.75
+43.9s 20 model_EXP-006_fold0.pt -> ['/kaggle/input/notebooks/bahin9ch/04-batch1']
+46.9s 21 /tmp/ipykernel_22/3680677870.py:18: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+46.9s 22 x = (torch.from_numpy(img).to(dev).permute(2, 0, 1)[None].float() / 255 - mean) / std
+46.9s 23 
+46.9s 24 /tmp/ipykernel_22/3680677870.py:18: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+46.9s 25 x = (torch.from_numpy(img).to(dev).permute(2, 0, 1)[None].float() / 255 - mean) / std
+52.7s 26 /tmp/ipykernel_22/3680677870.py:24: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+52.7s 27 Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+52.7s 28 return t, float(torch.softmax(out, 1)[0, t]), ((c - c.min()) / (c.max() - c.min() + 1e-8)).detach().cpu().numpy()
+52.7s 29 
+52.7s 30 /tmp/ipykernel_22/3680677870.py:24: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+52.7s 31 Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+52.7s 32 return t, float(torch.softmax(out, 1)[0, t]), ((c - c.min()) / (c.max() - c.min() + 1e-8)).detach().cpu().numpy()
+78.8s 33 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+78.8s 34 cells[i][c] = re.sub('\\\\\|', '|', cell)
+79.0s 35 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+79.0s 36 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+79.8s 37 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+79.9s 38 [NbConvertApp] Writing 2773049 bytes to __notebook__.ipynb
+82.6s 39 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+83.2s 40 [NbConvertApp] Support files will be in __results___files/
+83.2s 41 [NbConvertApp] Making directory __results___files
+83.2s 42 [NbConvertApp] Writing 314767 bytes to __results__.html

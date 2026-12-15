@@ -1,0 +1,89 @@
+8.4s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.4s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.4s 3 0.00s - to python to disable frozen modules.
+8.4s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.0s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.0s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.0s 7 0.00s - to python to disable frozen modules.
+9.0s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+30.1s 9 splits23.csv -> ['/kaggle/input/notebooks/bahin9ch/08-exp009-23classes']
+30.9s 10 model_EXP-006_fold0.pt -> ['/kaggle/input/notebooks/bahin9ch/04-batch1']
+31.6s 11 model_EXP-006_fold1.pt -> ['/kaggle/input/notebooks/bahin9ch/04-batch1']
+32.2s 12 model_EXP-006_fold2.pt -> ['/kaggle/input/notebooks/bahin9ch/04-batch1']
+33.1s 13 model_EXP-006_fold3.pt -> ['/kaggle/input/notebooks/bahin9ch/04-batch1']
+33.7s 14 model_EXP-006_fold4.pt -> ['/kaggle/input/notebooks/bahin9ch/04-batch1']
+34.3s 15 oof_EXP-006.npy -> ['/kaggle/input/datasets/bahin9ch/hk16-oof']
+243.8s 16 images chargees (10662, 224, 224, 3) 209s
+284.0s 17 embeddings in22k (10662, 768)
+284.3s 18 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+284.3s 19 
+284.3s 20 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+318.2s 21 embeddings dinov3 (10662, 768)
+320.0s 22 pli 0: 37 rares | controle poids EXP-006 vs OOF : accord 1.000
+321.9s 23 pli 1: 37 rares | controle poids EXP-006 vs OOF : accord 1.000
+324.0s 24 pli 2: 36 rares | controle poids EXP-006 vs OOF : accord 1.000
+325.6s 25 pli 3: 36 rares | controle poids EXP-006 vs OOF : accord 1.000
+327.6s 26 pli 4: 37 rares | controle poids EXP-006 vs OOF : accord 1.000
+327.6s 27 emb7.npz ecrit : ['in22k', 'dinov3']
+330.5s 28 classes23.json -> ['/kaggle/input/notebooks/bahin9ch/08-exp009-23classes']
+331.2s 29 test_probs_EXP-006.npy -> ['/kaggle/input/datasets/bahin9ch/hk16-oof']
+332.0s 30 oof_EXP-009.npy -> ['/kaggle/input/notebooks/bahin9ch/08-exp009-23classes']
+332.8s 31 test_probs_EXP-009.npy -> ['/kaggle/input/notebooks/bahin9ch/08-exp009-23classes']
+332.8s 32 EXPERT B : OOF sur les 183 images rares (hasard ~0.14 ; classe majoritaire 0.29)
+333.6s 33 in22k   logreg  macro-F1(7) 0.6054 | accuracy 0.6175
+333.9s 34 in22k   knn     macro-F1(7) 0.4661 | accuracy 0.5301
+334.7s 35 dinov3  logreg  macro-F1(7) 0.4695 | accuracy 0.5464
+335.0s 36 dinov3  knn     macro-F1(7) 0.3160 | accuracy 0.4426
+335.0s 37 expert retenu (meilleure macro-F1 a 7 classes) : ('in22k', 'logreg')
+335.0s 38 
+335.0s 39 SEUIL tau du MoE dur (CV) :
+335.0s 40 tau 0.1 : macro-F1(23) 0.0479 | F1(16) 0.0573 | fausses alertes 8518
+335.0s 41 tau 0.2 : macro-F1(23) 0.2171 | F1(16) 0.2956 | fausses alertes 6188
+335.0s 42 tau 0.3 : macro-F1(23) 0.3293 | F1(16) 0.4499 | fausses alertes 4253
+335.0s 43 tau 0.4 : macro-F1(23) 0.4026 | F1(16) 0.5503 | fausses alertes 2920
+335.2s 44 tau 0.5 : macro-F1(23) 0.4637 | F1(16) 0.6335 | fausses alertes 2013
+335.2s 45 tau 0.6 : macro-F1(23) 0.5169 | F1(16) 0.7037 | fausses alertes 1362
+335.2s 46 tau 0.7 : macro-F1(23) 0.5589 | F1(16) 0.7682 | fausses alertes 867
+335.2s 47 tau 0.8 : macro-F1(23) 0.5887 | F1(16) 0.8211 | fausses alertes 537
+335.2s 48 tau 0.9 : macro-F1(23) 0.6134 | F1(16) 0.8593 | fausses alertes 284
+335.2s 49 tau retenu : 0.9
+335.2s 50 
+335.2s 51 COMPARAISON (fa = fausses alertes : images des 16 classes predites rares ; CV : 8966 images, test : 1513)
+335.2s 52 variante  cv_f1_16  cv_f1_23  rares_f1  rares_rappel  fa_cv  test_f1_16  fa_test  mcc_test
+335.2s 53 A 16 seul    0.8806    0.6033    0.0000        0.0000      0      0.8555        0    0.9210
+335.2s 54 B 23 classes (EXP-009)    0.8697    0.6402    0.1376        0.1360    112      0.8500       14    0.9117
+335.2s 55 C moyenne simple    0.8616    0.6104    0.0626        0.0985    524      0.8454       76    0.8831
+335.2s 56 D MoE dur (tau 0.9)    0.8593    0.6134    0.0757        0.1115    284      0.8314       73    0.8914
+335.2s 57 E MoE souple    0.7125    0.5198    0.0890        0.4126   1578      0.7065      261    0.7845
+335.2s 58 
+335.2s 59 RAPPEL par classe rare (CV poolee, n = 6 a 53 : indicatif)
+335.2s 60 A 16 seul  B 23 classes (EXP-009)  C moyenne simple  D MoE dur (tau 0.9)  E MoE souple
+335.2s 61 barretts                            0.0                   0.171             0.049                0.024         0.195
+335.2s 62 barretts-short-segment              0.0                   0.170             0.151                0.038         0.302
+335.2s 63 hemorrhoids                         0.0                   0.000             0.000                0.000         0.667
+335.2s 64 ileum                               0.0                   0.111             0.222                0.222         0.444
+335.2s 65 ulcerative-colitis-grade-0-1        0.0                   0.429             0.086                0.171         0.686
+335.2s 66 ulcerative-colitis-grade-1-2        0.0                   0.000             0.182                0.182         0.273
+335.2s 67 ulcerative-colitis-grade-2-3        0.0                   0.071             0.000                0.143         0.321
+335.2s 68 
+335.2s 69 DIFFERENCES (IC95, tirage de clusters entiers ; ne couvre pas le bruit d'entrainement ~0.005)
+342.7s 70 F1(16) : [D MoE dur (tau 0.9)] - [A 16 seul] = [-0.0276 ; -0.0152]
+350.2s 71 F1(16) : [E MoE souple] - [A 16 seul] = [-0.1818 ; -0.1557]
+357.8s 72 F1(23) : [D MoE dur (tau 0.9)] - [B 23 classes (EXP-009)] = [-0.0494 ; -0.0058]
+365.4s 73 F1(23) : [E MoE souple] - [B 23 classes (EXP-009)] = [-0.1402 ; -0.1027]
+365.4s 74 
+365.4s 75 AUROC dedans/dehors (rare = positif ; images 16 classes de la CV contre les 183 rares)
+365.4s 76 1 - MSP (16 classes)           0.5442
+365.4s 77 entropie (16 classes)          0.5083
+365.4s 78 routeur (OOF)                  0.8287
+365.4s 79 EXP-009 : proba des 7 rares    0.6753
+365.4s 80 
+365.4s 81 fichiers ecrits : ['oof_MOEhard.npy', 'oof_MOEsoft.npy', 'test_probs_MOEhard.npy', 'test_probs_MOEsoft.npy', 'emb7.npz', 'moe_features.npz']
+371.0s 82 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+371.0s 83 cells[i][c] = re.sub('\\\\\|', '|', cell)
+371.1s 84 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+371.1s 85 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+371.9s 86 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+372.0s 87 [NbConvertApp] Writing 71154 bytes to __notebook__.ipynb
+374.5s 88 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+375.1s 89 [NbConvertApp] Writing 407963 bytes to __results__.html

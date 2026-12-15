@@ -1,0 +1,3 @@
+exp_id,status,description,macro_f1_cv,macro_f1_test,mcc_test,notes,timestamp
+MOE-hard,OK,"MoE : EXP-006 (16 cl.) + expert B ('in22k', 'logreg') + routeur logreg (MSP, entropie, conf. B)",0.8593,0.8314,0.8914,macro-F1 sur 16 classes ; CV 23 cl. 0.6134 ; fausses alertes cv 284,2026-12-11 11:40:01
+MOE-soft,OK,"MoE : EXP-006 (16 cl.) + expert B ('in22k', 'logreg') + routeur logreg (MSP, entropie, conf. B)",0.7125,0.7065,0.7845,macro-F1 sur 16 classes ; CV 23 cl. 0.5198 ; fausses alertes cv 1578,2026-12-11 11:40:01

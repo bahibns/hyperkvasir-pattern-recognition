@@ -1,0 +1,89 @@
+7.4s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.4s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.4s 3 0.00s - to python to disable frozen modules.
+7.4s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.9s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.9s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.9s 7 0.00s - to python to disable frozen modules.
+7.9s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.9s 9 Writing train_seg.py
+102.8s 10 990 paires | 986 clusters | plus grand cluster : 2 | images en cluster > 1 : 8
+102.8s 11 taille des plis : [198, 198, 197, 198, 199] | aire du polype (mediane) : 0.114
+1671.4s 12 ===== GPU 0 =====
+1671.4s 13 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1671.4s 14 /kaggle/working/train_seg.py:165: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+1671.4s 15 Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+1671.4s 16 run += float(loss) * len(idx)
+1671.4s 17 fold 0 ep 1/40 loss 0.9254 val_dice(suivi, pas de selection) 0.8164 t=27s
+1671.4s 18 fold 0 ep 10/40 loss 0.1250 val_dice(suivi, pas de selection) 0.8968 t=139s
+1671.4s 19 fold 0 ep 20/40 loss 0.0617 val_dice(suivi, pas de selection) 0.9120 t=266s
+1671.4s 20 fold 0 ep 30/40 loss 0.0471 val_dice(suivi, pas de selection) 0.9092 t=394s
+1671.4s 21 fold 0 ep 40/40 loss 0.0439 val_dice(suivi, pas de selection) 0.9096 t=521s
+1671.4s 22 fold 0 termine en 522s
+1671.4s 23 fold 1 ep 1/40 loss 0.8781 val_dice(suivi, pas de selection) 0.7600 t=14s
+1671.4s 24 fold 1 ep 10/40 loss 0.1101 val_dice(suivi, pas de selection) 0.9019 t=129s
+1671.4s 25 fold 1 ep 20/40 loss 0.0649 val_dice(suivi, pas de selection) 0.9097 t=257s
+1671.4s 26 fold 1 ep 30/40 loss 0.0471 val_dice(suivi, pas de selection) 0.9099 t=384s
+1671.4s 27 fold 1 ep 40/40 loss 0.0444 val_dice(suivi, pas de selection) 0.9152 t=511s
+1671.4s 28 fold 1 termine en 512s
+1671.4s 29 fold 2 ep 1/40 loss 0.8376 val_dice(suivi, pas de selection) 0.7914 t=16s
+1671.4s 30 fold 2 ep 10/40 loss 0.1316 val_dice(suivi, pas de selection) 0.9063 t=131s
+1671.4s 31 fold 2 ep 20/40 loss 0.0639 val_dice(suivi, pas de selection) 0.9101 t=259s
+1671.4s 32 fold 2 ep 30/40 loss 0.0473 val_dice(suivi, pas de selection) 0.9149 t=387s
+1671.4s 33 fold 2 ep 40/40 loss 0.0438 val_dice(suivi, pas de selection) 0.9125 t=515s
+1671.4s 34 fold 2 termine en 516s
+1671.4s 35 
+1671.4s 36 ===== GPU 1 =====
+1671.4s 37 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1671.4s 38 /kaggle/working/train_seg.py:165: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+1671.4s 39 Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+1671.4s 40 run += float(loss) * len(idx)
+1671.4s 41 fold 3 ep 1/40 loss 0.9901 val_dice(suivi, pas de selection) 0.7596 t=27s
+1671.4s 42 fold 3 ep 10/40 loss 0.1125 val_dice(suivi, pas de selection) 0.8891 t=148s
+1671.4s 43 fold 3 ep 20/40 loss 0.0632 val_dice(suivi, pas de selection) 0.9090 t=286s
+1671.4s 44 fold 3 ep 30/40 loss 0.0479 val_dice(suivi, pas de selection) 0.9162 t=425s
+1671.4s 45 fold 3 ep 40/40 loss 0.0437 val_dice(suivi, pas de selection) 0.9131 t=563s
+1671.4s 46 fold 3 termine en 564s
+1671.4s 47 fold 4 ep 1/40 loss 0.8884 val_dice(suivi, pas de selection) 0.7765 t=18s
+1671.4s 48 fold 4 ep 10/40 loss 0.1190 val_dice(suivi, pas de selection) 0.8944 t=144s
+1671.4s 49 fold 4 ep 20/40 loss 0.0636 val_dice(suivi, pas de selection) 0.9014 t=283s
+1671.4s 50 fold 4 ep 30/40 loss 0.0479 val_dice(suivi, pas de selection) 0.9134 t=422s
+1671.4s 51 fold 4 ep 40/40 loss 0.0449 val_dice(suivi, pas de selection) 0.9134 t=560s
+1671.4s 52 fold 4 termine en 562s
+1671.4s 53 
+1673.3s 54 {
+1673.3s 55 "n": 990,
+1673.3s 56 "dice_moyen": 0.9127844427502446,
+1673.3s 57 "dice_ic95": [
+1673.3s 58 0.9038540379863114,
+1673.3s 59 0.9216188460397126
+1673.3s 60 ],
+1673.3s 61 "iou_moyen": 0.8620499618206882,
+1673.3s 62 "iou_ic95": [
+1673.3s 63 0.8510107963760006,
+1673.3s 64 0.8730880961702205
+1673.3s 65 ],
+1673.3s 66 "dice_median": 0.9626422417051113,
+1673.3s 67 "dice_poole": 0.9188643730093009,
+1673.3s 68 "dice_par_pli": {
+1673.3s 69 "0": 0.9096,
+1673.3s 70 "1": 0.9152,
+1673.3s 71 "2": 0.9125,
+1673.3s 72 "3": 0.9131,
+1673.3s 73 "4": 0.9134
+1673.3s 74 },
+1673.3s 75 "dice_par_taille": {
+1673.3s 76 "petit": 0.8897,
+1673.3s 77 "moyen": 0.9338,
+1673.3s 78 "grand": 0.9149
+1673.3s 79 },
+1673.3s 80 "part_dice_sous_0.5": 0.030303030303030304
+1673.3s 81 }
+1680.9s 82 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+1680.9s 83 cells[i][c] = re.sub('\\\\\|', '|', cell)
+1681.0s 84 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+1681.0s 85 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+1681.8s 86 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+1681.8s 87 [NbConvertApp] Writing 22916 bytes to __notebook__.ipynb
+1684.3s 88 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+1684.9s 89 [NbConvertApp] Writing 365460 bytes to __results__.html

@@ -1,0 +1,5 @@
+{
+ "best": "R4",
+ "f1_moy_seeds": 0.6667766019216753,
+ "rule": "max de la moyenne par seed de macro-F1 a 7 classes (OOF poolee)"
+}
