@@ -44,3 +44,4 @@ Run on Kaggle (T4 x2): Python 3.13, torch 2.11.0, timm 1.0.30.
 
 
 Note: src/from_notebooks/ keeps the training script as run in each notebook. train_exp.py differs between notebooks 03, 04 and 05 (three versions). No script was extracted for EXP-001 (notebook 02).
+- results/figures_summary/: 14 summary figures (fig01-fig14) built from the final numbers, used in the slides
