@@ -1,4 +1,4 @@
-# HyperKvasir: 16-class classification and polyp segmentation
+﻿# HyperKvasir: 16-class classification and polyp segmentation
 
 Pattern Recognition project (RFVI), M2 I2A, UMBB. Authors: Hammache Abdelmalek, Bensoula Abdelbahi, Ferguene Sid Ahmed. Defense: 17 Dec 2026.
 
@@ -26,9 +26,10 @@ Pattern Recognition project (RFVI), M2 I2A, UMBB. Authors: Hammache Abdelmalek, 
 - Segmentation (U-Net, ConvNeXt-T encoder, 990 pairs): Dice 0.9128, IoU 0.8620 (CV).
 
 ## Quick demo (no GPU, no images)
-pip install numpy pandas matplotlib
-python demo/demo.py # EXP-006 by default
-python demo/demo.py EXP-006 7 # second argument: random seed for the 5 sample images
+
+    pip install numpy pandas matplotlib
+    python demo/demo.py            # EXP-006 by default
+    python demo/demo.py EXP-006 7  # 2nd argument: random seed for the 5 sample images
 
 Recomputes the macro-F1 of EXP-006 (CV 0.8806, test 0.8555) from the stored predictions, prints 5 test predictions with temperature-calibrated probabilities and writes a confusion matrix. It replays stored predictions; it does not run the network (no weights are stored).
 
