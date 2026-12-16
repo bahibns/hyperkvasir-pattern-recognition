@@ -56,3 +56,5 @@ HyperKvasir (Borgli et al., Scientific Data, 2020, doi:10.1038/s41597-020-00622-
 Run on Kaggle (T4 GPU): Python 3.13, torch 2.11.0, timm 1.0.30. The classical baseline runs on CPU (scikit-image, scikit-learn).
 
 Note: `src/from_notebooks/` keeps the training script as run in each notebook. `train_exp.py` differs between notebooks 03, 04 and 05 (three versions). No script was extracted for EXP-001 (notebook 02). All versions use the same `protocol/splits.csv`.
+
+- `docs/`: final report (PDF) and defense slides (PPTX).
