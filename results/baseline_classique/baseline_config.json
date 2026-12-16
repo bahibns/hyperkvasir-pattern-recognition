@@ -1,0 +1,35 @@
+{
+ "descripteurs": "HOG(1764) + LBP uniforme 3x3 (90) + histogrammes HSV (48) + moments de Hu (7)",
+ "taille": 128,
+ "svm": "StandardScaler + SVC rbf C=10 gamma=scale class_weight=balanced",
+ "logreg": "StandardScaler + LogisticRegression C=0.05 class_weight=balanced",
+ "hyperparametres": "fixes a l'avance, non regles",
+ "resume": [
+  {
+   "modele": "SVM-RBF",
+   "f1_cv": 0.6994,
+   "cv_lo": 0.6814,
+   "cv_hi": 0.7164,
+   "f1_test": 0.6889,
+   "test_lo": 0.6536,
+   "test_hi": 0.7112,
+   "bal_acc_cv": 0.6871,
+   "acc_cv": 0.8049,
+   "mcc_cv": 0.7875,
+   "mcc_test": 0.7771
+  },
+  {
+   "modele": "LogReg",
+   "f1_cv": 0.6907,
+   "cv_lo": 0.6721,
+   "cv_hi": 0.7077,
+   "f1_test": 0.6931,
+   "test_lo": 0.6571,
+   "test_hi": 0.7148,
+   "bal_acc_cv": 0.6939,
+   "acc_cv": 0.7737,
+   "mcc_cv": 0.754,
+   "mcc_test": 0.7608
+  }
+ ]
+}
