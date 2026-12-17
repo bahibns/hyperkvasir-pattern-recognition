@@ -58,3 +58,7 @@ Run on Kaggle (T4 GPU): Python 3.13, torch 2.11.0, timm 1.0.30. The classical ba
 Note: `src/from_notebooks/` keeps the training script as run in each notebook. `train_exp.py` differs between notebooks 03, 04 and 05 (three versions). No script was extracted for EXP-001 (notebook 02). All versions use the same `protocol/splits.csv`.
 
 - `docs/`: final report (PDF) and defense slides (PPTX).
+
+- `results/confusion_matrices/`: confusion matrices (CV and test) of all 16-class experiments and ensembles, notebook 18.
+
+- `results/confusion_matrices/`: confusion matrices (CV and test) of all 16-class experiments and ensembles, notebook 18.
